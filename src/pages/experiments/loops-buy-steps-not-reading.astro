@@ -1,0 +1,31 @@
+---
+import PostPage from '../../components/PostPage.astro';
+import { parsePost } from '../../lib/post';
+import { Content, frontmatter } from '../../../posts/loops-buy-steps-not-reading.md';
+
+const post = parsePost(frontmatter);
+---
+
+<PostPage
+	post={post}
+	title="Loops Buy Steps, Not Reading"
+	kicker="Research · Looped models · 2026"
+	meta={[
+		{ k: 'model', v: 'LFM2.5-230M · looped' },
+		{ k: 'against', v: 'LFM2.5-350M' },
+		{ k: 'benchmark', v: 'NESTFUL · maths half' },
+		{ k: 'seeds', v: '2 per arm' },
+	]}
+	og={{
+		image: '/og/loops-buy-steps-not-reading.png',
+		imageAlt:
+			'Loops Buy Steps, Not Reading: on NESTFUL’s maths half a looped 230M gets 9.3% of plans right, against 10.6% for the plain 230M and 14.5% for the plain 350M.',
+	}}
+>
+	<Fragment slot="sub">
+		A loop added to a 230M model works as a dial on long chains. <em>
+			On a real tool-calling benchmark it bought nothing, and a short check shows why.
+		</em>
+	</Fragment>
+	<Content />
+</PostPage>

@@ -36,6 +36,15 @@ const namesExperimentHref = 'https://x.com/inductive_ml/status/20759951918243310
 
 export const experiments: Experiment[] = [
 	{
+		month: 'Dec',
+		year: '2026',
+		title: 'Loops Buy Steps, Not Reading',
+		excerpt:
+			'A loop added to a 230M model follows chains twice as long as it trained on. On a real tool-calling benchmark it bought nothing: 9.3% of plans right against 10.6% without the loop. A short check shows the benchmark is limited by reading, not by steps.',
+		highlight: '9.3% of plans right against 10.6% without the loop',
+		href: '/experiments/loops-buy-steps-not-reading',
+	},
+	{
 		month: 'Nov',
 		year: '2026',
 		title: 'Training on Partial Evidence',
