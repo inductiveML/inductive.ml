@@ -10,6 +10,7 @@ import OrgLinks from '../components/OrgLinks.astro';
 import {
 	auditChecks,
 	github,
+	headline,
 	huggingFace,
 	isExternal,
 	mlxrl,
@@ -31,6 +32,11 @@ const otherReleases = releases.filter((r) => r !== mlxrl);
 	<main>
 		<div class="shell">
 			<section class="hero">
+				<a class="hero-news" href={headline.href} target="_blank" rel="noreferrer">
+					<span class="hero-news-tag">{headline.tag}</span>
+					<span class="hero-news-text">{headline.text}</span>
+					<span class="hero-news-go" aria-hidden="true">↗</span>
+				</a>
 				<p class="kicker">Independent AI research · Est. 2026 · Bangalore</p>
 				<h1>Better intelligence through <span class="accent">simpler ideas.</span></h1>
 				<p class="lede">Research on representation, adaptation, and intelligence.</p>

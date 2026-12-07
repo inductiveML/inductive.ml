@@ -256,6 +256,42 @@ canvas {
   gap: 32px;
   padding: 88px 0 72px;
 }
+.hero-news {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+  align-self: flex-start;
+  max-width: 100%;
+  padding: 10px 16px;
+  border: 1px solid var(--ink);
+  font-size: 15px;
+  line-height: 1.4;
+  transition:
+    background-color 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease;
+}
+.hero-news:hover {
+  border-color: var(--crimson);
+  color: var(--crimson);
+}
+.hero-news-tag {
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+.hero-news-text {
+  font-weight: 600;
+}
+.hero-news-go {
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 12px;
+}
 .hero h1 {
   margin: 0;
   font-size: clamp(48px, 7vw, 96px);
