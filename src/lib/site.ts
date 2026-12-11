@@ -160,8 +160,17 @@ export const mlxrl: FeaturedRelease = {
 	usedIn: namesExperimentHref,
 };
 
-/** Coastline, the lab's newest model release; the home page announces it in the hero. */
-export const coastline: Release = {
+/** Coastline on Qwen4-35B-A3B, the lab's newest model release; the home page announces it in the hero. */
+export const coastlineQwen4: Release = {
+	kind: 'Model',
+	name: 'Coastline · Qwen4-35B-A3B 2.41-bit',
+	note: 'Qwen4-35B-A3B with 10.54 GB of active weights at 2.41 bpw; 99.22% of BF16 on the All-6 average, and it runs on 16 GB Macs.',
+	highlight: '99.22% of BF16',
+	host: huggingFace,
+	href: 'https://huggingface.co/inductiveML/Coastline-Qwen4-35B-A3B-2.41bit',
+};
+
+export const coastlineQwen38: Release = {
 	kind: 'Model',
 	name: 'Coastline · Qwen3.8-27B 1.77-bit',
 	note: 'Qwen3.8-27B in 5.94 GB at 1.767 bpw, embeddings and output head included; 94.6% of BF16 on a five-benchmark average.',
@@ -179,13 +188,14 @@ export interface Headline {
 /** The announcement shown above the home hero. */
 export const headline: Headline = {
 	tag: 'New',
-	text: 'Coastline: Qwen3.8-27B compressed to 1.77 bits. 5.94 GB, every weight quantized, 94.6% of BF16 quality.',
-	href: coastline.href,
+	text: 'Coastline: Qwen4-35B-A3B compressed to 2.41 bits. Runs on a 16 GB Mac and keeps 99.22% of BF16 quality.',
+	href: coastlineQwen4.href,
 };
 
 export const releases: Release[] = [
 	mlxrl,
-	coastline,
+	coastlineQwen4,
+	coastlineQwen38,
 	{
 		kind: 'Library',
 		name: 'Ternel',
